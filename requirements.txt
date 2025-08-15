@@ -1,0 +1,7 @@
+# Core
+numpy
+torch
+torchvision
+torchmeta==1.8.0
+higher
+pillow
